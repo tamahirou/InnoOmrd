@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ADG1334BRSZ
+D ADG1334BRSZ, Analogue SPDT Switch Quad SPDT, 12V, 20-Pin, SSOP
+K
+F https://datasheet.datasheetarchive.com/originals/distributors/Datasheets-4/DSA-67617.pdf
+$ENDCMP
+#
+#End Doc Library

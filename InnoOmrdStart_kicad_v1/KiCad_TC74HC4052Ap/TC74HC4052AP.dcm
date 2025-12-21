@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TC74HC4052AP
+D Dual SP4T(1:4)/Analog Multiplexer, DIP16
+K
+F https://toshiba.semicon-storage.com/info/docget.jsp?did=16132&prodName=TC74HC4052AP
+$ENDCMP
+#
+#End Doc Library

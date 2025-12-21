@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'ADG1334BRSZ'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Analog Devices", "ADG1334BRSZ" (!) = "", "SOP65P780X200-20N", "Small Outline Packages", "584-ADG1334BRSZ", "https://www.mouser.co.uk/ProductDetail/Analog-Devices/ADG1334BRSZ?qs=BpaRKvA4VqHGOX%252BrF3fAog%3D%3D", "ADG1334BRSZ, Analogue SPDT Switch Quad SPDT, 12V, 20-Pin, SSOP", "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets-4/DSA-67617.pdf", "2 mm"
+END_PART
+
+END.

@@ -1,0 +1,16 @@
+.ADG1334BRSZ :1 ;ADG1334BRSZ, Analogue SPDT Switch Quad SPDT, 12V, 20-Pin, SSOP
+SOP65P780X200-20N
+*STM IC
+*NGS
+*PLB 1="IN1" 2="S1A" 3="D1" 4="S1B" 5="VSS" 6="GND" 7="S2B" 8="D2" 9="S2A" 10="IN2" 11="IN3" 12="S3A" 13="D3" 14="S3B" 15="NC" 16="VDD" 17="S4B" 18="D4" 19="S4A" 20="IN4"
+*MXP 20
+*DFN ADG1334BRSZ
+~!Mouser Part Number (584-ADG1334BRSZ)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Analog-Devices/ADG1334BRSZ?qs=BpaRKvA4VqHGOX%252BrF3fAog%3D%3D)
+~!Manufacturer_Name (Analog Devices)
+~!Manufacturer_Part_Number (ADG1334BRSZ)
+~!Link Datasheet (https://datasheet.datasheetarchive.com/originals/distributors/Datasheets-4/DSA-67617.pdf)
+~!Height (2mm)
+~!3D_Model (ADG1334BRSZ)
+ADG1334BRSZ
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 7.1!U 8.1!U 9.1!U 10.1!U 20.1!U 19.1!U 18.1!U 17.1!U 16.1!U 15.1!U 14.1!U 13.1!U 12.1!U 11.1!U 

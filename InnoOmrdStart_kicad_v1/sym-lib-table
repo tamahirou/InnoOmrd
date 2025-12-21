@@ -1,0 +1,7 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "ADG1334BRSZ")(type "KiCad")(uri "${KIPRJMOD}/ADG1334BRSZ/KiCad/ADG1334BRSZ.kicad_sym")(options "")(descr ""))
+  (lib (name "SS12D00G3")(type "KiCad")(uri "${KIPRJMOD}/KiCad_SS12D00G3/SS12D00G3.kicad_sym")(options "")(descr ""))
+  (lib (name "AE-DRV8835-S")(type "KiCad")(uri "${KIPRJMOD}/KiCad_DRV8835/AE-DRV8835-S.kicad_sym")(options "")(descr ""))
+  (lib (name "TC74HC4052AP")(type "KiCad")(uri "${KIPRJMOD}/KiCad_TC74HC4052Ap/TC74HC4052AP.kicad_sym")(options "")(descr ""))
+)
